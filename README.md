@@ -2,6 +2,10 @@
   <img src="assets/nuhut-logo.svg" alt="Nuhut" width="560">
 </p>
 
+<p align="center">
+  Sponsored by <a href="https://codazzel.com"><strong>Codazzel</strong></a>, a digital design and technology studio.
+</p>
+
 **Nuhut** (chickpea) is a portable, stack-agnostic kit that makes an AI coding agent work
 like a disciplined product team instead of a fast typist. It is small and plain, and it
 holds its shape under pressure.
